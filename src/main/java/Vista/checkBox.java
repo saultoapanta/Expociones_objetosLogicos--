@@ -66,7 +66,7 @@ public class checkBox extends javax.swing.JFrame {
                     .addGroup(layout.createSequentialGroup()
                         .addGap(143, 143, 143)
                         .addComponent(btnAceptar)))
-                .addContainerGap(40, Short.MAX_VALUE))
+                .addContainerGap(16, Short.MAX_VALUE))
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -80,7 +80,7 @@ public class checkBox extends javax.swing.JFrame {
                     .addComponent(cbxPrueba))
                 .addGap(38, 38, 38)
                 .addComponent(btnAceptar)
-                .addContainerGap(155, Short.MAX_VALUE))
+                .addContainerGap(19, Short.MAX_VALUE))
         );
 
         pack();

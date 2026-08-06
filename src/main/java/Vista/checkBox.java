@@ -43,6 +43,7 @@ public class checkBox extends javax.swing.JFrame {
         jLabel2.setText("Nombre");
 
         cbxPrueba.setText("¿acepta vender su alma?");
+        cbxPrueba.addActionListener(this::cbxPruebaActionPerformed);
 
         btnAceptar.setText("Aceptar");
         btnAceptar.addActionListener(this::btnAceptarActionPerformed);
@@ -101,6 +102,10 @@ public class checkBox extends javax.swing.JFrame {
         
         
     }//GEN-LAST:event_btnAceptarActionPerformed
+
+    private void cbxPruebaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_cbxPruebaActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_cbxPruebaActionPerformed
 
     /**
      * @param args the command line arguments
